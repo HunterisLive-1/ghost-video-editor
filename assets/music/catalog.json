@@ -1,0 +1,34 @@
+{
+  "tracks": [
+    {
+      "file": "track01.mp3",
+      "title": "Energetic pulse (placeholder)",
+      "moods": ["energetic", "upbeat"],
+      "bpm": 128
+    },
+    {
+      "file": "track02.mp3",
+      "title": "Calm ambient bed (placeholder)",
+      "moods": ["calm", "ambient"],
+      "bpm": 72
+    },
+    {
+      "file": "track03.mp3",
+      "title": "Dramatic rise (placeholder)",
+      "moods": ["dramatic", "tense", "emotional"],
+      "bpm": 90
+    },
+    {
+      "file": "track04.mp3",
+      "title": "Playful bounce (placeholder)",
+      "moods": ["funny", "upbeat", "energetic"],
+      "bpm": 110
+    },
+    {
+      "file": "track05.mp3",
+      "title": "Inspirational pads (placeholder)",
+      "moods": ["inspirational", "emotional", "calm"],
+      "bpm": 85
+    }
+  ]
+}

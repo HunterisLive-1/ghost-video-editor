@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "id": "center_fade_io",
+      "name": "Center — Fade in + out",
+      "category": "Basic",
+      "description": "Balanced center title with soft fades.",
+      "clip": {
+        "font_size": 64,
+        "font_color": "white",
+        "box": 1,
+        "box_color": "black@0.5",
+        "x_expr": "(w-text_w)/2",
+        "y_expr": "(h-text_h)/2",
+        "animation": { "kind": "fade_in_out", "fade_in_ms": 500, "fade_out_ms": 500 }
+      }
+    },
+    {
+      "id": "center_fade_in",
+      "name": "Center — Fade in only",
+      "category": "Basic",
+      "description": "Holds at full opacity through the end.",
+      "clip": {
+        "font_size": 60,
+        "box_color": "black@0.45",
+        "animation": { "kind": "fade_in", "fade_in_ms": 600, "fade_out_ms": 0 }
+      }
+    },
+    {
+      "id": "big_bold",
+      "name": "Big & bold",
+      "category": "Basic",
+      "description": "Large hero title.",
+      "clip": {
+        "font_size": 88,
+        "box": 0,
+        "font_color": "white",
+        "animation": { "kind": "fade_in_out", "fade_in_ms": 400, "fade_out_ms": 500 }
+      }
+    },
+    {
+      "id": "gold_lux",
+      "name": "Gold luxury",
+      "category": "Basic",
+      "description": "Warm gold on dark vignette box.",
+      "clip": {
+        "font_size": 72,
+        "font_color": "gold",
+        "box_color": "black@0.65",
+        "animation": { "kind": "fade_in_out", "fade_in_ms": 600, "fade_out_ms": 700 }
+      }
+    },
+    {
+      "id": "top_banner",
+      "name": "Top banner",
+      "category": "Layout",
+      "description": "Title anchored upper third.",
+      "clip": {
+        "font_size": 48,
+        "y_expr": "h*0.12",
+        "x_expr": "(w-text_w)/2",
+        "box_color": "black@0.35",
+        "animation": { "kind": "fade_in", "fade_in_ms": 400, "fade_out_ms": 0 }
+      }
+    },
+    {
+      "id": "lower_soft",
+      "name": "Lower third soft",
+      "category": "Layout",
+      "description": "Bottom-aligned caption style.",
+      "clip": {
+        "font_size": 42,
+        "y_expr": "h*0.82",
+        "x_expr": "(w-text_w)/2",
+        "font_color": "white@0.95",
+        "box_color": "black@0.4",
+        "animation": { "kind": "fade_in_out", "fade_in_ms": 400, "fade_out_ms": 500 }
+      }
+    },
+    {
+      "id": "left_aligned",
+      "name": "Editorial left",
+      "category": "Layout",
+      "description": "Left margin headline.",
+      "clip": {
+        "font_size": 56,
+        "x_expr": "w*0.06",
+        "y_expr": "h*0.42",
+        "animation": { "kind": "fade_in", "fade_in_ms": 450, "fade_out_ms": 0 }
+      }
+    },
+    {
+      "id": "no_box_minimal",
+      "name": "Minimal (no box)",
+      "category": "Basic",
+      "description": "Clean text, no background.",
+      "clip": {
+        "font_size": 58,
+        "box": 0,
+        "animation": { "kind": "fade_in_out", "fade_in_ms": 500, "fade_out_ms": 500 }
+      }
+    },
+    {
+      "id": "small_label",
+      "name": "Small label",
+      "category": "Basic",
+      "description": "Compact line for labels.",
+      "clip": {
+        "font_size": 32,
+        "box_color": "black@0.35",
+        "animation": { "kind": "fade_in", "fade_in_ms": 300, "fade_out_ms": 0 }
+      }
+    },
+    {
+      "id": "epic_hold",
+      "name": "Epic hold",
+      "category": "Basic",
+      "description": "Large with long fade-in.",
+      "clip": {
+        "font_size": 80,
+        "box": 1,
+        "animation": { "kind": "fade_in", "fade_in_ms": 900, "fade_out_ms": 400 }
+      }
+    },
+    {
+      "id": "slide_in_left",
+      "name": "Slide in — left",
+      "category": "Motion",
+      "description": "Slides from left into center with fade.",
+      "clip": {
+        "font_size": 64,
+        "box_color": "black@0.48",
+        "animation": { "kind": "fade_in", "fade_in_ms": 500, "fade_out_ms": 400 },
+        "template_id": "slide_in_left"
+      }
+    },
+    {
+      "id": "slide_in_right",
+      "name": "Slide in — right",
+      "category": "Motion",
+      "description": "Slides from right into center.",
+      "clip": {
+        "font_size": 62,
+        "animation": { "kind": "fade_in", "fade_in_ms": 520, "fade_out_ms": 420 },
+        "template_id": "slide_in_right"
+      }
+    },
+    {
+      "id": "slide_in_bottom",
+      "name": "Slide in — bottom",
+      "category": "Motion",
+      "description": "Rises from lower area.",
+      "clip": {
+        "font_size": 58,
+        "animation": { "kind": "fade_in_out", "fade_in_ms": 450, "fade_out_ms": 500 },
+        "template_id": "slide_in_bottom"
+      }
+    },
+    {
+      "id": "typewriter",
+      "name": "Typewriter",
+      "category": "Motion",
+      "description": "Characters appear in sequence (short titles work best).",
+      "clip": {
+        "font_size": 52,
+        "box_color": "black@0.42",
+        "animation": { "kind": "none", "fade_in_ms": 0, "fade_out_ms": 0 },
+        "template_id": "typewriter"
+      }
+    },
+    {
+      "id": "zoom_punch",
+      "name": "Zoom punch",
+      "category": "Motion",
+      "description": "Font size ramps up for impact.",
+      "clip": {
+        "font_size": 72,
+        "box": 0,
+        "animation": { "kind": "fade_in_out", "fade_in_ms": 200, "fade_out_ms": 450 },
+        "template_id": "zoom_punch"
+      }
+    },
+    {
+      "id": "neon_glow",
+      "name": "Neon glow",
+      "category": "Motion",
+      "description": "Cyan glow behind bright text.",
+      "clip": {
+        "font_size": 64,
+        "box": 0,
+        "animation": { "kind": "fade_in_out", "fade_in_ms": 350, "fade_out_ms": 400 },
+        "template_id": "neon_glow"
+      }
+    },
+    {
+      "id": "cinematic_lower_third",
+      "name": "Cinematic lower third",
+      "category": "Motion",
+      "description": "Label bar + main line at bottom.",
+      "clip": {
+        "font_size": 48,
+        "animation": { "kind": "fade_in_out", "fade_in_ms": 400, "fade_out_ms": 500 },
+        "template_id": "cinematic_lower_third"
+      }
+    },
+    {
+      "id": "gaming_killfeed",
+      "name": "Gaming kill feed",
+      "category": "Motion",
+      "description": "High-contrast top-right strip.",
+      "clip": {
+        "font_size": 36,
+        "animation": { "kind": "fade_in", "fade_in_ms": 200, "fade_out_ms": 200 },
+        "template_id": "gaming_killfeed"
+      }
+    },
+    {
+      "id": "glitch_flash",
+      "name": "Glitch flash",
+      "category": "Motion",
+      "description": "RGB split style (three layers).",
+      "clip": {
+        "font_size": 68,
+        "box": 0,
+        "animation": { "kind": "fade_in_out", "fade_in_ms": 120, "fade_out_ms": 200 },
+        "template_id": "glitch_flash"
+      }
+    },
+    {
+      "id": "minimal_dot",
+      "name": "Minimal dot lead",
+      "category": "Motion",
+      "description": "Bullet + title.",
+      "clip": {
+        "font_size": 54,
+        "animation": { "kind": "fade_in", "fade_in_ms": 400, "fade_out_ms": 0 },
+        "template_id": "minimal_dot"
+      }
+    }
+  ]
+}

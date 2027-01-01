@@ -1,0 +1,22 @@
+.env
+logs/
+data/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Bundled binaries exceed GitHub 100MB limit; use system FFmpeg or download locally
+ffmpeg/
+
+# PyInstaller / local build artifacts
+build/
+dist/
+
+# Inno Setup output
+installer_output/
+
+# graphifyy — local knowledge graph (regenerate: `graphify update .`)
+graphify-out/

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "neutral",
+      "label": "Neutral / identity",
+      "file": "neutral.cube"
+    },
+    {
+      "id": "warm_shadows",
+      "label": "Warm shadows",
+      "file": "warm_shadows.cube"
+    },
+    {
+      "id": "cool_highlights",
+      "label": "Cool highlights",
+      "file": "cool_highlights.cube"
+    },
+    {
+      "id": "boost_red",
+      "label": "Teal-orange (red lift)",
+      "file": "boost_red.cube"
+    },
+    {
+      "id": "boost_cyan",
+      "label": "Cyan push",
+      "file": "boost_cyan.cube"
+    },
+    {
+      "id": "desaturate",
+      "label": "Muted / desaturate",
+      "file": "desaturate.cube"
+    },
+    {
+      "id": "punchy",
+      "label": "Punchy contrast chip",
+      "file": "punchy.cube"
+    },
+    {
+      "id": "vintage_wash",
+      "label": "Vintage wash",
+      "file": "vintage_wash.cube"
+    },
+    {
+      "id": "night_blue",
+      "label": "Night blue",
+      "file": "night_blue.cube"
+    },
+    {
+      "id": "sunset",
+      "label": "Sunset warmth",
+      "file": "sunset.cube"
+    },
+    {
+      "id": "chromatic_soft",
+      "label": "Soft chroma",
+      "file": "chromatic_soft.cube"
+    },
+    {
+      "id": "mono_tint",
+      "label": "Mono green tint",
+      "file": "mono_tint.cube"
+    }
+  ]
+}

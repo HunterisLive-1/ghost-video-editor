@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "layouts": [
+    { "id": "classic_graphite", "name": "Classic — graphite", "variant": "classic_2up", "bg": "0x1a1a22" },
+    { "id": "classic_navy", "name": "Classic — navy", "variant": "classic_2up", "bg": "0x0d1b2a" },
+    { "id": "classic_ember", "name": "Classic — ember", "variant": "classic_2up", "bg": "0x221410" },
+    { "id": "minimal_dark", "name": "Minimal — focus CTA", "variant": "minimal", "bg": "0x121218" },
+    { "id": "minimal_mist", "name": "Minimal — mist", "variant": "minimal", "bg": "0x1c1c24" },
+    { "id": "triple_row", "name": "Triple cards", "variant": "triple", "bg": "0x15151c" },
+    { "id": "triple_ocean", "name": "Triple — ocean", "variant": "triple", "bg": "0x0a1929" },
+    { "id": "single_hero", "name": "Single hero + strip", "variant": "single", "bg": "0x18181f" },
+    { "id": "wide_cinema", "name": "Letterbox bars", "variant": "cinema", "bg": "0x0a0a0f" },
+    { "id": "contrast_light", "name": "Light cards (dark text)", "variant": "light", "bg": "0xe8e6e1" }
+  ]
+}

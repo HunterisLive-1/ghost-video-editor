@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "note": "Reference: values match engine.transitions.TransitionType and FFmpeg xfade built-ins. Custom graphs (glitch, VHS, page-flip) are not in this pack.",
+  "ffmpeg_help": "ffmpeg -h filter=xfade"
+}

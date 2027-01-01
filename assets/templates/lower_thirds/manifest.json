@@ -1,0 +1,79 @@
+{
+  "templates": [
+    {
+      "id": "youtube_card",
+      "label": "YouTube Card",
+      "description": "Centered in the lower area — headline + optional subline.",
+      "font_size": 44,
+      "font_color": "white",
+      "box": 1,
+      "box_color": "black@0.55",
+      "x_expr": "(w-text_w)/2",
+      "y_expr": "h*0.72-text_h",
+      "default_duration_ms": 5500,
+      "animation_kind": "fade_in",
+      "fade_in_ms": 450,
+      "fade_out_ms": 400
+    },
+    {
+      "id": "broadcast_left",
+      "label": "Broadcast left",
+      "description": "Left-aligned lower third (talking-head style).",
+      "font_size": 40,
+      "font_color": "white",
+      "box": 1,
+      "box_color": "0x1a1a1a@0.75",
+      "x_expr": "48",
+      "y_expr": "h*0.76-text_h",
+      "default_duration_ms": 5000,
+      "animation_kind": "fade_in",
+      "fade_in_ms": 350,
+      "fade_out_ms": 350
+    },
+    {
+      "id": "news_banner",
+      "label": "News banner",
+      "description": "Wide bar feel, centered text near bottom.",
+      "font_size": 38,
+      "font_color": "yellow",
+      "box": 1,
+      "box_color": "0x000080@0.8",
+      "x_expr": "(w-text_w)/2",
+      "y_expr": "h*0.82-text_h",
+      "default_duration_ms": 4500,
+      "animation_kind": "fade_in_out",
+      "fade_in_ms": 300,
+      "fade_out_ms": 500
+    },
+    {
+      "id": "minimal_caption",
+      "label": "Minimal caption",
+      "description": "Small, subtle caption strip.",
+      "font_size": 32,
+      "font_color": "0xEEEEEE",
+      "box": 1,
+      "box_color": "black@0.4",
+      "x_expr": "(w-text_w)/2",
+      "y_expr": "h*0.88-text_h",
+      "default_duration_ms": 4000,
+      "animation_kind": "fade_in",
+      "fade_in_ms": 280,
+      "fade_out_ms": 280
+    },
+    {
+      "id": "social_corner",
+      "label": "Social handle",
+      "description": "Lower-right — good for @handle or short CTA.",
+      "font_size": 36,
+      "font_color": "white",
+      "box": 1,
+      "box_color": "0x5865F2@0.85",
+      "x_expr": "w-text_w-56",
+      "y_expr": "h*0.80-text_h",
+      "default_duration_ms": 6000,
+      "animation_kind": "fade_in",
+      "fade_in_ms": 400,
+      "fade_out_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Ghost Editor — runtime + PyInstaller build (Python 3.10+)
+# Preview: install VLC 64-bit separately; must match Python architecture.
+#
+# HTTP: Pexels/Pixabay stock clients and the GitHub update checker use urllib
+# (stdlib), not the requests package.
+
+PySide6>=6.7
+google-genai>=1.0
+python-dotenv>=1.0
+loguru>=0.7
+python-vlc>=3.0
+faster-whisper>=1.0
+yt-dlp>=2024.1
+
+# Phase 10 — beat analysis (optional; `engine/beat_detector.py` no-ops if missing)
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# Phase 13.3 — AI thumbnail (PIL compositing)
+Pillow>=10.0.0
+
+# Frozen Windows .exe — `scripts/build_pyinstaller.ps1` (after `pip install -r requirements.txt`)
+PyInstaller>=6.0

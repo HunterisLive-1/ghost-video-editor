@@ -1,0 +1,50 @@
+{
+  "templates": [
+    {
+      "id": "graphite",
+      "label": "Graphite",
+      "description": "Neutral dark slate — works with most footage.",
+      "intro_file": "intro_graphite.mp4",
+      "outro_file": "outro_graphite.mp4",
+      "duration_ms": 4000,
+      "preview_hex": "#1e1e28"
+    },
+    {
+      "id": "amber",
+      "label": "Amber",
+      "description": "Warm brown tone — cozy / interview feel.",
+      "intro_file": "intro_amber.mp4",
+      "outro_file": "outro_amber.mp4",
+      "duration_ms": 4000,
+      "preview_hex": "#2a1a10"
+    },
+    {
+      "id": "ocean",
+      "label": "Ocean",
+      "description": "Cool deep blue — tech / corporate.",
+      "intro_file": "intro_ocean.mp4",
+      "outro_file": "outro_ocean.mp4",
+      "duration_ms": 4000,
+      "preview_hex": "#0d2138"
+    },
+    {
+      "id": "paper",
+      "label": "Paper",
+      "description": "Light neutral — minimal title on pale ground.",
+      "intro_file": "intro_paper.mp4",
+      "outro_file": "outro_paper.mp4",
+      "duration_ms": 3500,
+      "preview_hex": "#e6e2d8",
+      "title_font_color": "0x222222"
+    },
+    {
+      "id": "violet",
+      "label": "Violet",
+      "description": "Muted purple — creative / channel branding.",
+      "intro_file": "intro_violet.mp4",
+      "outro_file": "outro_violet.mp4",
+      "duration_ms": 4000,
+      "preview_hex": "#241835"
+    }
+  ]
+}

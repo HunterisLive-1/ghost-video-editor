@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "play_res": [1920, 1080],
+  "styles": [
+    {
+      "id": "word_highlight",
+      "name": "Word-by-word highlight",
+      "description": "Karaoke-style: words light up in order (white → yellow).",
+      "renderer": "karaoke"
+    },
+    {
+      "id": "pop_in",
+      "name": "Pop-in words",
+      "description": "Each word scales up quickly as it appears (approximation via karaoke + bold).",
+      "renderer": "pop_in"
+    },
+    {
+      "id": "tiktok_classic",
+      "name": "TikTok classic",
+      "description": "Bottom-centered white text with a thick black outline.",
+      "renderer": "tiktok"
+    },
+    {
+      "id": "fire_mode",
+      "name": "Fire mode",
+      "description": "Warm orange–yellow fill with a dark outline (bold titles).",
+      "renderer": "fire"
+    },
+    {
+      "id": "gaming_pill",
+      "name": "Gaming",
+      "description": "High-contrast white on a dark semi-transparent box.",
+      "renderer": "gaming"
+    },
+    {
+      "id": "minimal_dot",
+      "name": "Minimal dot",
+      "description": "Small bullet and line, minimal chrome.",
+      "renderer": "minimal_dot"
+    },
+    {
+      "id": "split_line",
+      "name": "Split line",
+      "description": "Two lines: first line neutral, second line emphasis color.",
+      "renderer": "split"
+    }
+  ]
+}
